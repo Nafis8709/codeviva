@@ -32,6 +32,8 @@ Here is the run from the demo video, on the live site with real Gemini calls. I 
 
 Gemini also timed out twice during this run. Both times CodeViva kept my answers and showed a Retry button, and Retry worked.
 
+**About the demo video:** every question, answer, grade and score in it comes from this real run on the live site. To get sharp full-HD frames, I saved the session the app keeps in the browser and reopened it in a local copy of the same code, then took screenshots there. The file picker was filmed locally from a clone of the same repo, and the Retry banner shows the same message the live site showed. The narration is a synthetic text-to-speech voice reading my script.
+
 ## Who it's for, and why now
 
 It's for CS students who have to defend a project out loud: a viva, an oral exam, a demo or a code walkthrough. It's also for junior developers who will hear "walk me through your project" in an interview.
